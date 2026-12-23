@@ -1,0 +1,9 @@
+[project]
+name = "flights-lakehouse-pipeline"
+version = "1.0.0"
+description = "Medallion (bronze/silver/gold) pipeline with data-quality gates on OpenFlights data, built with SQL and DuckDB."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

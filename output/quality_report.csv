@@ -1,0 +1,12 @@
+check_name,table_name,severity,failed_rows,total_rows,status,description
+airports_id_not_null,silver.airports,critical,0,7698,pass,Every airport has an id
+airports_id_unique,silver.airports,critical,0,7698,pass,Airport ids are unique
+airports_coordinates_in_range,silver.airports,critical,0,7698,pass,Latitude and longitude are valid
+airports_iata_format,silver.airports,warning,0,7698,pass,IATA codes have 3 characters
+airlines_id_unique,silver.airlines,critical,0,6161,pass,Airline ids are unique
+airlines_country_known,silver.airlines,warning,157,6161,warn,Airline country matches a known country
+routes_stops_valid,silver.routes,critical,0,67663,pass,Stops is a non-negative number
+routes_src_airport_known,silver.routes,warning,483,67663,warn,Origin airport exists in airports
+routes_dst_airport_known,silver.routes,warning,488,67663,warn,Destination airport exists in airports
+routes_airline_known,silver.routes,warning,479,67663,warn,Airline exists in airlines
+routes_not_self_loop,silver.routes,warning,1,67663,warn,Origin and destination differ

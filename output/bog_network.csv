@@ -1,0 +1,75 @@
+destination,destination_name,city,country,is_international,airlines,airline_codes,distance_km
+MIA,Miami International Airport,Miami,United States,true,5,"AA, AV, LA, UA, US",2434.9
+UIO,Mariscal Sucre International Airport,Quito,Ecuador,true,4,"2K, AV, CM, EQ",712.2
+CCS,Simón Bolívar International Airport,Caracas,Venezuela,true,4,"AV, CM, EQ, V0",1025.5
+FLL,Fort Lauderdale Hollywood International Airport,Fort Lauderdale,United States,true,4,"AV, B6, NK, US",2460.8
+MEX,Licenciado Benito Juarez International Airport,Mexico City,Mexico,true,4,"4O, AM, AV, CM",3158.9
+JFK,John F Kennedy International Airport,New York,United States,true,4,"AV, DL, UA, US",3996.3
+VVC,Vanguardia Airport,Villavicencio,Colombia,false,3,"9R, AV, LA",83.8
+PEI,Matecaña International Airport,Pereira,Colombia,false,3,"AV, CM, LA",176.9
+MDE,Jose Maria Córdova International Airport,Rio Negro,Colombia,false,3,"AV, CM, LA",215.4
+CLO,Alfonso Bonilla Aragon International Airport,Cali,Colombia,false,3,"AV, CM, LA",279.3
+BGA,Palonegro Airport,Bucaramanga,Colombia,false,3,"AV, CM, LA",289.9
+UIB,El Caraño Airport,Quibdo,Colombia,false,3,"9R, AV, LA",297.3
+CTG,Rafael Nuñez International Airport,Cartagena,Colombia,false,3,"AV, CM, LA",655.9
+BAQ,Ernesto Cortissoz International Airport,Barranquilla,Colombia,false,3,"AV, CM, LA",691.6
+SMR,Simón Bolívar International Airport,Santa Marta,Colombia,false,3,"AV, CM, LA",713.7
+LET,Alfredo Vásquez Cobo International Airport,Leticia,Colombia,false,3,"AV, CM, LA",1093.8
+ADZ,Gustavo Rojas Pinilla International Airport,San Andres Island,Colombia,false,3,"AV, CM, LA",1207.7
+HAV,José Martí International Airport,Havana,Cuba,true,3,"AV, CM, CU",2218.7
+MCO,Orlando International Airport,Orlando,United States,true,3,"AV, B6, US",2744.7
+DFW,Dallas Fort Worth International Airport,Dallas-Fort Worth,United States,true,3,"AA, LA, US",3932.9
+GRU,Guarulhos - Governador André Franco Montoro International Airport,Sao Paulo,Brazil,true,3,"AV, JJ, LA",4335.9
+IBE,Perales Airport,Ibague,Colombia,false,2,"AV, LA",113.7
+EYP,El Yopal Airport,Yopal,Colombia,false,2,"AV, LA",207.0
+NVA,Benito Salas Airport,Neiva,Colombia,false,2,"AV, LA",232.6
+SJE,Jorge E. Gonzalez Torres Airport,San Jose Del Guaviare,Colombia,false,2,"9R, AV",289.2
+BUN,Gerardo Tobar López Airport,Buenaventura,Colombia,false,2,"9R, AV",330.1
+FLA,Gustavo Artunduaga Paredes Airport,Florencia,Colombia,false,2,"9R, AV",380.2
+CUC,Camilo Daza International Airport,Cucuta,Colombia,false,2,"AV, LA",401.7
+AUC,Santiago Perez Airport,Arauca,Colombia,false,2,"9R, AV",459.9
+MTR,Los Garzones Airport,Monteria,Colombia,false,2,"AV, LA",494.4
+PSO,Antonio Narino Airport,Pasto,Colombia,false,2,"9R, AV",506.9
+CZU,Las Brujas Airport,Corozal,Colombia,false,2,"9R, AV",530.1
+PUU,Tres De Mayo Airport,Puerto Asis,Colombia,false,2,"9R, LA",534.9
+VUP,Alfonso López Pumarejo Airport,Valledupar,Colombia,false,2,"AV, LA",645.1
+PDA,Obando Airport,Puerto Inírida,Colombia,false,2,"9R, AV",698.4
+PCR,German Olano Airport,Puerto Carreno,Colombia,false,2,"9R, AV",754.7
+PTY,Tocumen International Airport,Panama City,Panama,true,2,"AV, CM",755.1
+AUA,Queen Beatrix International Airport,Oranjestad,Aruba,true,2,"AV, LA",978.9
+GYE,José Joaquín de Olmedo International Airport,Guayaquil,Ecuador,true,2,"2K, AV",993.9
+PUJ,Punta Cana International Airport,Punta Cana,Dominican Republic,true,2,"AV, CM",1664.8
+LIM,Jorge Chávez International Airport,Lima,Peru,true,2,"AV, LA",1888.3
+CUN,Cancún International Airport,Cancun,Mexico,true,2,"AV, CM",2277.7
+IAH,George Bush Intercontinental Houston Airport,Houston,United States,true,2,"AV, UA",3584.9
+IAD,Washington Dulles International Airport,Washington,United States,true,2,"AV, UA",3822.2
+EWR,Newark Liberty International Airport,Newark,United States,true,2,"AV, UA",4002.0
+SCL,Comodoro Arturo Merino Benítez International Airport,Santiago,Chile,true,2,"AV, LA",4250.7
+YYZ,Lester B. Pearson International Airport,Toronto,Canada,true,2,"AC, AV",4367.2
+EZE,Ministro Pistarini International Airport,Buenos Aires,Argentina,true,2,"AR, AV",4688.9
+MAD,Adolfo Suárez Madrid–Barajas Airport,Madrid,Spain,true,2,"AV, IB",8031.4
+FRA,Frankfurt am Main Airport,Frankfurt,Germany,true,2,"AV, LH",9087.1
+MZL,La Nubia Airport,Manizales,Colombia,false,1,AV,150.5
+AXM,El Eden Airport,Armenia,Colombia,false,1,AV,181.6
+EOH,Enrique Olaya Herrera Airport,Medellin,Colombia,false,1,9R,232.5
+EJA,Yariguíes Airport,Barrancabermeja,Colombia,false,1,AV,261.0
+SVI,Eduardo Falla Solano Airport,San Vincente De Caguan,Colombia,false,1,9R,291.7
+TME,Gustavo Vargas Airport,Tame,Colombia,false,1,9R,328.0
+RVE,Los Colonizadores Airport,Saravena,Colombia,false,1,9R,356.0
+PPN,Guillermo León Valencia Airport,Popayan,Colombia,false,1,AV,370.3
+APO,Antonio Roldan Betancourt Airport,Carepa,Colombia,false,1,9R,447.5
+VGZ,Villa Garzón Airport,Villa Garzon,Colombia,false,1,9R,495.9
+IPI,San Luis Airport,Ipiales,Colombia,false,1,9R,579.2
+MVP,Fabio Alberto Leon Bentley Airport,Mitu,Colombia,false,1,9R,579.4
+RCH,Almirante Padilla Airport,Rio Hacha,Colombia,false,1,AV,770.7
+CUR,Hato International Airport,Willemstad,Netherlands Antilles,true,1,AV,1009.0
+SJO,Juan Santamaria International Airport,San Jose,Costa Rica,true,1,AV,1255.6
+SDQ,Las Américas International Airport,Santo Domingo,Dominican Republic,true,1,AV,1602.1
+SJU,Luis Munoz Marin International Airport,San Juan,Puerto Rico,true,1,AV,1765.3
+SAL,Monseñor Óscar Arnulfo Romero International Airport,San Salvador,El Salvador,true,1,AV,1902.2
+GUA,La Aurora Airport,Guatemala City,Guatemala,true,1,AV,2103.0
+LPB,El Alto International Airport,La Paz,Bolivia,true,1,AV,2448.2
+ATL,Hartsfield Jackson Atlanta International Airport,Atlanta,United States,true,1,DL,3388.7
+GIG,Rio Galeão – Tom Jobim International Airport,Rio De Janeiro,Brazil,true,1,AV,4541.1
+BCN,Barcelona International Airport,Barcelona,Spain,true,1,AV,8513.4
+CDG,Charles de Gaulle International Airport,Paris,France,true,1,AF,8644.7
